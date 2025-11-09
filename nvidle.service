@@ -1,0 +1,9 @@
+[Unit]
+Description=NVIDIA Fan Idler
+
+[Service]
+ExecStart=/usr/local/libexec/nvidle.py 37% 50-60
+Environment="PYTHONUNBUFFERED=TRUE"
+
+[Install]
+WantedBy=multi-user.target
